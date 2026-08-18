@@ -31,7 +31,7 @@ Before starting the project, make sure you have installed:
 - Docker
 - Docker Compose
 1. Clone the repository
-git clone https://github.com/<your-username>/binance-etl.git
+git clone https://github.com/WeirdJuice/MyETL.git
 cd binance-etl
 2. Configure environment variables
 Create a .env file based on .env.example:
